@@ -23,7 +23,7 @@
 ## Activities
 
 ### Events
-* [Event Ideas]()
+* [Event Ideas](https://github.com/acmucsd/wiki/wiki/Event-Ideas)
 * [Event Calendar]()
 
 ### Projects
