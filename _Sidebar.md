@@ -1,7 +1,7 @@
 ## Overview
 * [What is ACM?](https://github.com/acmucsd/acm-wiki/wiki/What-is-ACM%3F)
 * [Mission and Goals](https://github.com/acmucsd/acm-wiki/wiki/Mission-and-Goals)
-* [FAQ]
+* [FAQ](https://github.com/acmucsd/wiki/wiki/Frequently-Asked-Questions)
 
 ## Resources
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
