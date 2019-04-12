@@ -8,6 +8,6 @@ Welcome to the **ACM Wiki!**
 |||
 
 # Resources
-* Account List
+* [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
 * [Officer Directory](https://docs.google.com/spreadsheets/d/1lRkHbth3ERllYEjHhGbbmLjB6x7mUR1Ylb_BVEAjO94/edit?usp=sharing)
 * [Contact Sheet]()
