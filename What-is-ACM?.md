@@ -1,5 +1,10 @@
 # What is ACM?
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/32719891/56018456-0853f000-5cb7-11e9-96f9-bfd7337dd696.png"  
+  width="300" height="300">
+</p>
+
 ## Globally
 The Association for Computing Machinery, also known as ACM, is the world’s largest society for computing. Created during the beginning of the Computer Revolution, the organization has played a strong role in the development of the field. With over 100,000 members, ACM’s members span the entire globe and are leaders throughout industry and research. The organization aims to advance the field of computing as both a science and as a profession, so that its members can use their knowledge for the greater social good.
 
