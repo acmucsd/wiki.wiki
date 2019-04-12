@@ -8,9 +8,10 @@
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
 * [Officer Directory](https://docs.google.com/spreadsheets/d/1lRkHbth3ERllYEjHhGbbmLjB6x7mUR1Ylb_BVEAjO94/edit?usp=sharing)
 
-## Logistics
-
 ## Membership
+* [Definition]
+* [Benefits]
+* [Portal]
 
 ## Activities
 
@@ -23,8 +24,17 @@
 * [Project Teams]
 
 ## Sponsorship
+* [Recommended Companies]
+* [Current Companies]
+* [Contact List]
+
+## Logistics
+* [Room Booking]()
 
 ## Finance
 * [Funding]()
+* [Finance Chart]()
 
 ## Marketing
+* [Style Guide]()
+* [Flyer Guide]
