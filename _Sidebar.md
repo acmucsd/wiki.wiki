@@ -31,7 +31,7 @@
 * [Project Teams]()
 
 ## Sponsorship
-* [Recommended Companies]()
+* [Recommended Companies](https://github.com/acmucsd/wiki/wiki/Recommended-Companies)
 * [Current Companies]()
 
 ## Logistics
