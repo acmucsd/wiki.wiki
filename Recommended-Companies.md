@@ -1,15 +1,16 @@
 # Recommended Companies
-These are companies that it's recommended that the sponsorship team attempt to contact
+These are companies that it's recommended that the sponsorship team attempt to contact.
 
-** Big Five
+**Big Five**
 * Google
 * Apple
 * Amazon
 * Microsoft
 * Facebook
 
-** Large
+**Large**
 
-** Medium
+**Medium**
 
-** Small
+**Small**
+* Zesty.io
