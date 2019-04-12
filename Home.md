@@ -9,4 +9,5 @@ Welcome to the **ACM Wiki!**
 
 # Resources
 * Account List
-* Contact Sheet
+* [Officer Directory](https://docs.google.com/spreadsheets/d/1lRkHbth3ERllYEjHhGbbmLjB6x7mUR1Ylb_BVEAjO94/edit?usp=sharing)
+* [Contact Sheet]()
