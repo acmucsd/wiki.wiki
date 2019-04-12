@@ -1,2 +1,2 @@
   <img src="https://user-images.githubusercontent.com/32719891/56018456-0853f000-5cb7-11e9-96f9-bfd7337dd696.png"  
-  width="10" height="10"> Property of the UC San Diego Chapter of the Association for Computing Machinery
+  width="20" height="20"> Property of the UC San Diego Chapter of the Association for Computing Machinery
