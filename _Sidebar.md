@@ -27,7 +27,7 @@
 * [Event Calendar]()
 
 ### Projects
-* [Project Ideas]()
+* [Project Ideas](https://github.com/acmucsd/wiki/wiki/Project-Ideas)
 * [Project Teams]()
 
 ## Sponsorship
