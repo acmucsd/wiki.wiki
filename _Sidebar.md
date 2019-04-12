@@ -16,23 +16,23 @@
 * [Other Contacts]()
 
 ## Membership
-* [Definition]
-* [Benefits]
-* [Portal]
+* [Definition]()
+* [Benefits]()
+* [Portal]()
 
 ## Activities
 
 ### Events
-* [Event Ideas]
-* [Event Calendar]
+* [Event Ideas]()
+* [Event Calendar]()
 
 ### Projects
-* [Project Ideas]
-* [Project Teams]
+* [Project Ideas]()
+* [Project Teams]()
 
 ## Sponsorship
-* [Recommended Companies]
-* [Current Companies]
+* [Recommended Companies]()
+* [Current Companies]()
 
 ## Logistics
 * [Room Booking]()
@@ -43,4 +43,4 @@
 
 ## Marketing
 * [Style Guide]()
-* [Flyer Guide]
+* [Flyer Guide]()
