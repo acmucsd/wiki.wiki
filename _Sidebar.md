@@ -15,11 +15,16 @@
 ## Activities
 
 ### Events
+* [Event Ideas]
+* [Event Calendar]
 
 ### Projects
+* [Project Ideas]
+* [Project Teams]
 
 ## Sponsorship
 
 ## Finance
+* [Funding]()
 
 ## Marketing
