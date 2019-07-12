@@ -22,7 +22,7 @@ Otherwise, feel free to click on one of the below links to jump to your role.
 |[VPE](https://github.com/acmucsd/wiki/wiki/External)|
 |[VPF](https://github.com/acmucsd/wiki/wiki/Finance)|
 
-# Links
+# Overview
 
 # Frequently Asked Questions
 Note that these are shortened responses. The full FAQ is available here.
@@ -54,3 +54,8 @@ For a fast response, post in _#board_ on the **ACM Discord** or **ACM Casual Mes
 * [Finance Request](https://github.com/acmucsd/wiki/wiki/Finance-Request)
 * [Logistics Request](https://github.com/acmucsd/wiki/wiki/Logistics-Request)
 * [Marketing Request](https://github.com/acmucsd/wiki/wiki/Marketing-Request)
+
+# Social Media
+
+| Facebook | Instagram | LinkedIn | Discord       | Medium |
+| --------- | ---------- | -------- | -------------- | ------- |
