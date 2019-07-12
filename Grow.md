@@ -1,5 +1,5 @@
 # Board Member Development
-To us, your role as an ACM Board member are side responsibilities.
+To us, your role as an ACM Board member are your side responsibilities.
 
 As important as growing the ACM community is, we want every person to also remember that their own growth comes first. So we've compiled a ton of resources to help you out. All of these resources are crowdsourced so feel free to contribute in whatever means you see fit. If you'd like to start your own guide, feel free to! Just navigate to the [**Grow Folder**](https://drive.google.com/drive/u/1/folders/1eLo7zPMhk_lgaH4ZL-rxkWnRRR1dc63g) in the ACM Wiki.
 
