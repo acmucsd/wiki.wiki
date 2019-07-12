@@ -1,4 +1,4 @@
-<br>
+
 Welcome to <b>ACM at UC San Diego's Wiki!</b>
 <br><br>
 This Wiki has been created to help you navigate your role as an ACM Board Member.
