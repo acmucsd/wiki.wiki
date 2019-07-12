@@ -11,7 +11,7 @@
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
 * [Officer Directory](https://docs.google.com/spreadsheets/d/1lRkHbth3ERllYEjHhGbbmLjB6x7mUR1Ylb_BVEAjO94/edit?usp=sharing)
 * [Contacts]()
-* [Grow]()
+* [Grow](https://github.com/acmucsd/wiki/wiki/Grow)
 * [Fun]()
 * [Finance Request]()
 * [Logistics Request]()
