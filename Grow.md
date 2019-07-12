@@ -19,6 +19,6 @@ Not a Board member? Don't worry. Each year, the Membership Team publishes a [**M
 
 ## Personal
 * [Reading Recommendations](https://docs.google.com/document/d/1JgMarMYvFahEpA23x-eWraFedqydUP1BvYkatwjwILY/edit#) - A list of Grow resources including books, articles and TED Talks.
-* [Personal Finances]() - A guide to investing and managing your money.
+* [Personal Finances](https://docs.google.com/document/d/1YElnoeuyEyE_snTBu_oy7IaC6hP0i_t7LzcylSNRQ3Q/edit#) - A guide to investing and managing your money.
 * [Dating Advice]() - Tips for balancing your personal relationships with the rest of college.
 * [Cool Things to Do in San Diego]() - A bucket list of things to eat and places to visit in San Diego.
