@@ -1,46 +1,70 @@
 ## Overview
 * [What is ACM?](https://github.com/acmucsd/acm-wiki/wiki/What-is-ACM%3F)
 * [Mission and Goals](https://github.com/acmucsd/acm-wiki/wiki/Mission-and-Goals)
-* [Board Structure](https://github.com/acmucsd/wiki/wiki/Board-Structure)
+* [Culture]()
+* [Structure](https://github.com/acmucsd/wiki/wiki/Board-Structure)
 * [Jargon](https://github.com/acmucsd/wiki/wiki/Jargon)
 * [FAQ](https://github.com/acmucsd/wiki/wiki/Frequently-Asked-Questions)
 
 ## Resources
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
 * [Officer Directory](https://docs.google.com/spreadsheets/d/1lRkHbth3ERllYEjHhGbbmLjB6x7mUR1Ylb_BVEAjO94/edit?usp=sharing)
-* [Demoing Links]()
-* [Forms and Sheets]()
-* [Alumni List]()
-* [Company Contacts]()
-* [Student Chapter Contacts]()
-* [Other Contacts]()
+* [Contacts]
+* [Fun]
+* [Finance Request]
+* [Logistics Request]
+* [Marketing Request]
 
 ## Membership
-* [Definition]()
-* [Benefits]()
-* [Portal]()
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Projects]()
 
-## Activities
+## Internal
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
 
-### Events
-* [Event Ideas](https://github.com/acmucsd/wiki/wiki/Event-Ideas)
-* [Event Calendar]()
-
-### Projects
-* [Project Ideas](https://github.com/acmucsd/wiki/wiki/Project-Ideas)
-* [Project Teams]()
-
-## Sponsorship
-* [Recommended Companies](https://github.com/acmucsd/wiki/wiki/Recommended-Companies)
-* [Current Companies]()
-
-## Logistics
-* [Room Booking]()
+## External
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
 
 ## Finance
-* [Funding]()
-* [Finance Chart]()
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
+
+## Dev Team
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
+
+## Socials
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
+
+## Events
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
 
 ## Marketing
-* [Style Guide]()
-* [Flyer Guide]()
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
+
+## Communications
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Projects]()
