@@ -22,8 +22,6 @@ Otherwise, feel free to click on one of the below links to jump to your role.
 |[VPE](https://github.com/acmucsd/wiki/wiki/External)|
 |[VPF](https://github.com/acmucsd/wiki/wiki/Finance)|
 
-# Overview
-
 # Frequently Asked Questions
 Note that these are shortened responses. The full FAQ is available here.
 * [What is ACM?](https://github.com/acmucsd/wiki/wiki/What-is-ACM%3F)
@@ -43,6 +41,8 @@ Still have questions?
 Ask questions with the following form.
 
 For a fast response, post in _#board_ on the **ACM Discord** or **ACM Casual Messenger**
+
+# Overview
 
 # Resources
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
