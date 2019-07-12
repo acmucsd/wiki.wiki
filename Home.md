@@ -26,7 +26,7 @@ Otherwise, feel free to click on one of the below links to jump to your role.
 
 # Frequently Asked Questions
 Note that these are shortened responses. The full FAQ is available here.
-* [What is ACM?]()
+* [What is ACM?](https://github.com/acmucsd/wiki/wiki/What-is-ACM%3F)
 * [What is ACM's structure?]()
 * [What are ACM Members?]()
 * [What are my responsibilities]()
