@@ -19,64 +19,64 @@
 * [Marketing Request](https://github.com/acmucsd/wiki/wiki/Marketing-Request)
 
 ## Board
-* [Role](https://github.com/acmucsd/wiki/wiki/Board-Role)
+* [Role](https://github.com/acmucsd/wiki/wiki/Board)
 
 ## President
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/President)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Membership
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Membership)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Internal
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Internal)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## External
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/External)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Finance
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Finance)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Dev Team
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Dev-Team)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
-## Socials
-* [Role]()
+## Social
+* [Role](https://github.com/acmucsd/wiki/wiki/Social)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Events
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Events)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Marketing
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Marketing)
 * [Team Structure]()
 * [Guide]()
 * [Relevant Links]()
 
 ## Communications
-* [Role]()
+* [Role](https://github.com/acmucsd/wiki/wiki/Communications)
 * [Team Structure]()
 * [Guide]()
 * [Projects]()
