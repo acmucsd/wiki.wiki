@@ -1,5 +1,3 @@
-# Mission and Goals
-
 ACM UC San Diego exists for the following reasons.
 
 ## Mission
