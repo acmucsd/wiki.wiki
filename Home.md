@@ -10,17 +10,17 @@ We operate much like a company and so we recruit throughout the course of the ye
 
 # Quick Navigation
 
-Are you a new Board member or seeking general board info? [Start here.]()
+Are you a new Board member or seeking general board info? [Start here.](https://github.com/acmucsd/wiki/wiki/Board)
 
 Otherwise, feel free to click on one of the below links to jump to your role.
 
 | Executive | Membership | Internal | External       | Finance |
 | --------- | ---------- | -------- | -------------- | ------- |
-| President | Dev Team   | Events   | Marketing      |         |
-| VPM       | Social     |          | Communications |         |
-| VPI       |            |          |                |         |
-| VPE       |            |          |                |         |
-| VPF       |            |          |                |         |
+|[President](https://github.com/acmucsd/wiki/wiki/President)|[Dev Team](https://github.com/acmucsd/wiki/wiki/Dev-Team)|[Events](https://github.com/acmucsd/wiki/wiki/Events)|[Marketing](https://github.com/acmucsd/wiki/wiki/Marketing)||
+|[VPM](https://github.com/acmucsd/wiki/wiki/Membership)|[Social](https://github.com/acmucsd/wiki/wiki/Social)     ||[Communications](https://github.com/acmucsd/wiki/wiki/Communications)||
+|[VPI](https://github.com/acmucsd/wiki/wiki/Internal)|
+|[VPE](https://github.com/acmucsd/wiki/wiki/External)|
+|[VPF](https://github.com/acmucsd/wiki/wiki/Finance)|
 
 # Links
 
