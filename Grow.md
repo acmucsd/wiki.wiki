@@ -1,0 +1,24 @@
+# Board Member Development
+To us, your role as an ACM Board member are side responsibilities.
+
+As important as growing the ACM community is, we want every person to also remember that their own growth comes first. So we've compiled a ton of resources to help you out. All of these resources are crowdsourced so feel free to contribute in whatever means you see fit. If you'd like to start your own guide, feel free to! Just navigate to the [**Grow Folder**](https://drive.google.com/drive/u/1/folders/1eLo7zPMhk_lgaH4ZL-rxkWnRRR1dc63g) in the ACM Wiki.
+
+Not a Board member? Don't worry. Each year, the Membership Team publishes a [**Membership Guide**]() which includes much of the information in the documents linked below. It'll highlight the essential pieces of information to help you navigate your career, your education, and your college experience. The Membership Team also hosts workshops on these topics in order to help you grow as ACM members!
+
+## Academic
+* [Recommended Classes]() | A list of fun and rewarding classes / professors you should take!
+
+## Professional
+* [Career Best Practices]() | A guide on how to act throughout your career and how to behave in the workplace.
+* [Resume Guide]() | A recipe to crafting your perfect resume.
+* [How to Crack That Coding Interview]() | A guide to preparing for your technical interviews.
+* [Internship Template]() | An annual list of internships you can apply to, just make a copy of the template.
+
+## Technical
+* [Git Guide]() | A guide to utilizing the popular version control tool, Git as well as the website GitHub.
+
+## Personal
+* [Reading Recommendations](https://docs.google.com/document/d/1JgMarMYvFahEpA23x-eWraFedqydUP1BvYkatwjwILY/edit#) | A list of external resources to help you grow, including books, articles and TED Talks.
+* [Personal Finances]() | A guide to investing and managing your money.
+* [Dating Advice]() | Tips for balancing your personal relationships with the rest of college.
+* [Cool Things To Do in San Diego]() A bucket list of things to eat and places to visit in San Diego.
