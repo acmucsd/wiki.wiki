@@ -10,6 +10,7 @@
 ## Resources
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
 * [Board Member List](https://github.com/acmucsd/wiki/wiki/Board-Member-List)
+* [Calendar](https://github.com/acmucsd/wiki/wiki/Calendar)
 * [Contacts](https://github.com/acmucsd/wiki/wiki/Contacts)
 * [Grow](https://github.com/acmucsd/wiki/wiki/Grow)
 * [Fun](https://github.com/acmucsd/wiki/wiki/Fun)
@@ -19,6 +20,12 @@
 
 ## Board
 * [Role](https://github.com/acmucsd/wiki/wiki/Board-Role)
+
+## President
+* [Role]()
+* [Team Structure]()
+* [Guide]()
+* [Relevant Links]()
 
 ## Membership
 * [Role]()
