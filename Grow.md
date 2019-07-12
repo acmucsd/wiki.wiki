@@ -12,13 +12,13 @@ Not a Board member? Don't worry. Each year, the Membership Team publishes a [**M
 * [Career Best Practices]() - A guide on how to act throughout your career and how to behave in the workplace.
 * [Resume Guide]() - A recipe to crafting your perfect resume.
 * [How to Crack That Coding Interview]() - A guide to preparing for your technical interviews.
-* [Internship Template]() - An annual list of internships you can apply to, just make a copy of the template.
+* [Internship Template]() - An annual list of internships, just make a copy of the template.
 
 ## Technical
 * [Git Guide]() - A guide teaching you the steps towards making a PR on GitHub.
 
 ## Personal
-* [Reading Recommendations](https://docs.google.com/document/d/1JgMarMYvFahEpA23x-eWraFedqydUP1BvYkatwjwILY/edit#) - A list of external resources to help you grow, including books, articles and TED Talks.
+* [Reading Recommendations](https://docs.google.com/document/d/1JgMarMYvFahEpA23x-eWraFedqydUP1BvYkatwjwILY/edit#) - A list of external Grow resources including books, articles and TED Talks.
 * [Personal Finances]() - A guide to investing and managing your money.
 * [Dating Advice]() - Tips for balancing your personal relationships with the rest of college.
 * [Cool Things To Do in San Diego]() - A bucket list of things to eat and places to visit in San Diego.
