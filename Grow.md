@@ -21,4 +21,4 @@ Not a Board member? Don't worry. Each year, the Membership Team publishes a [**M
 * [Reading Recommendations](https://docs.google.com/document/d/1JgMarMYvFahEpA23x-eWraFedqydUP1BvYkatwjwILY/edit#) - A list of Grow resources including books, articles and TED Talks.
 * [Personal Finances]() - A guide to investing and managing your money.
 * [Dating Advice]() - Tips for balancing your personal relationships with the rest of college.
-* [Cool Things To Do in San Diego]() - A bucket list of things to eat and places to visit in San Diego.
+* [Cool Things to Do in San Diego]() - A bucket list of things to eat and places to visit in San Diego.
