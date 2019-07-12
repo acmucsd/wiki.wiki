@@ -46,5 +46,11 @@ For a fast response, post in _#board_ on the **ACM Discord** or **ACM Casual Mes
 
 # Resources
 * [Account List](https://github.com/acmucsd/wiki/wiki/Account-List)
-* [Officer Directory](https://docs.google.com/spreadsheets/d/1lRkHbth3ERllYEjHhGbbmLjB6x7mUR1Ylb_BVEAjO94/edit?usp=sharing)
-* [Contact Sheet]()
+* [Board Member List](https://github.com/acmucsd/wiki/wiki/Board-Member-List)
+* [Calendar](https://github.com/acmucsd/wiki/wiki/Calendar)
+* [Contacts](https://github.com/acmucsd/wiki/wiki/Contacts)
+* [Grow](https://github.com/acmucsd/wiki/wiki/Grow)
+* [Fun](https://github.com/acmucsd/wiki/wiki/Fun)
+* [Finance Request](https://github.com/acmucsd/wiki/wiki/Finance-Request)
+* [Logistics Request](https://github.com/acmucsd/wiki/wiki/Logistics-Request)
+* [Marketing Request](https://github.com/acmucsd/wiki/wiki/Marketing-Request)
