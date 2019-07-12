@@ -15,11 +15,14 @@
 * [Logistics Request]
 * [Marketing Request]
 
+## Board
+* [Role]()
+
 ## Membership
 * [Role]()
 * [Team Structure]()
 * [Guide]()
-* [Projects]()
+* [Relevant Links]()
 
 ## Internal
 * [Role]()
