@@ -12,7 +12,7 @@ Below is terminology frequently used at ACM at UC San Diego
 * **External Team:** The team responsible for handling relations with third party organizations
 * **Board Member:** An elected ACM Member responsible for functions of the organization
 * **Ambassador:** An individual responsible for representing and advertising ACM
-* **Member Plus:** An individual who pays dues with international ACM
+* **Member++:** An individual who pays dues with international ACM
 * **Member:** An individual who registers into the ACM database (via the portal)
 
 ## Abbreviations
