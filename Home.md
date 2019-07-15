@@ -1,4 +1,6 @@
 
+***
+
 Welcome to <b>ACM at UC San Diego's Wiki!</b>
 <br><br>
 This Wiki has been created to help you navigate your role as an ACM Board Member.
@@ -40,7 +42,7 @@ Still have questions?
 
 Ask questions with the following form.
 
-For a fast response, post in _#board_ on the **ACM Discord** or **ACM Casual Messenger**
+For a fast response, post in `#board` on the **ACM Discord** or **ACM Casual Messenger**
 
 ## Overview
 * [Home](https://github.com/acmucsd/wiki/wiki)
