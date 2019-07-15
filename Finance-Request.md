@@ -8,9 +8,9 @@ To request event funding for food, fill out the [Logistics Request Form](https:/
 ## Travel
 The Executive Board will announce which conferences are being funded. If you wish to travel to any other conference or for any other purpose, we recommend filling out the Jacobs Travel Fund. This money comes from the IDEA Center, a third party.
 
-To request funding for travel, fill out the [IDEA Center Travel Fund form](http://jacobsschool.ucsd.edu/idea/resources/travel.shtml). Note that this form is not connected to ACM.
+To request funding for travel, fill out the [IDEA Center Travel Fund Form](http://jacobsschool.ucsd.edu/idea/resources/travel.shtml). Note that this form is not connected to ACM.
 
 ## All Else
 If the above two do not meet what you're looking for, or your activity no longer is able to request funding, then you can seek funding from ACM's other means. That is, we are funded by the Triton Software Engineering Student Council and by corporate sponsors. The Vice President Finance is in charge of approving this funding.
 
-To submit a finance request, fill out the finance request form.
+To submit a finance request, fill out the [Finance Request Form](https://docs.google.com/forms/d/e/1FAIpQLSeeYhsixjag4Lvq-zaKm2y-FFM1sNv3kh5sJHOpzEUBlN0G3g/viewform?usp=sf_link).
